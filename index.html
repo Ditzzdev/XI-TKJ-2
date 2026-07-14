@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XI TKJ 2 — SMK Negeri 3 Lubuklinggau</title>
+<meta name="description" content="Website profil resmi Kelas XI TKJ 2, SMK Negeri 3 Lubuklinggau.">
+
+<!-- Google Fonts: Poppins (display) & Inter (body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ BACKGROUND DECORATION ============ -->
+<canvas id="network-canvas" aria-hidden="true"></canvas>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="navbar__brand">
+      <span class="brand__mark">TKJ</span>
+      <span class="brand__text">XI TKJ 2</span>
+    </a>
+
+    <!-- Settings / Menu Toggle (berfungsi sebagai daftar navigasi section) -->
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="settingsMenu" aria-label="Buka menu navigasi">
+      <span class="menu-toggle__icon">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="menu-toggle__label">Menu</span>
+    </button>
+
+    <!-- Dropdown / Settings Panel -->
+    <nav class="settings-menu" id="settingsMenu" aria-label="Navigasi Section">
+      <a href="#home" class="settings-menu__link" data-link>Beranda</a>
+      <a href="#penjelasan" class="settings-menu__link" data-link>Penjelasan Kelas</a>
+      <a href="#visi" class="settings-menu__link" data-link>Visi</a>
+      <a href="#misi" class="settings-menu__link" data-link>Misi</a>
+      <a href="#tujuan" class="settings-menu__link" data-link>Tujuan</a>
+      <a href="#galeri" class="settings-menu__link" data-link>Galeri Foto</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO SECTION ============ -->
+<section class="hero" id="home">
+  <div class="hero__glass reveal">
+    <p class="hero__eyebrow">SMK Negeri 3 Lubuklinggau</p>
+    <h1 class="hero__title">Welcome to <span>Class XI TKJ 2</span></h1>
+    <p class="hero__subtitle">Terhubung, terampil, dan siap membangun jaringan masa depan — satu koneksi, satu kelas, satu tujuan.</p>
+    <a href="#penjelasan" class="hero__cta">Jelajahi Kelas Kami ↓</a>
+  </div>
+</section>
+
+<!-- ============ MAIN CONTENT ============ -->
+<main class="content">
+
+  <!-- Penjelasan Kelas -->
+  <section class="section" id="penjelasan">
+    <div class="section__card glass reveal">
+      <span class="section__eyebrow">01 · Tentang Kami</span>
+      <h2 class="section__title">Penjelasan Kelas</h2>
+      <p class="section__text">
+        XI TKJ 2 adalah kelas Teknik Komputer dan Jaringan di SMK Negeri 3 Lubuklinggau yang
+        berfokus pada pembelajaran instalasi jaringan, administrasi server, dan troubleshooting
+        perangkat komputer. Kelas ini terdiri dari siswa-siswi yang aktif, kreatif, dan memiliki
+        semangat tinggi dalam mengembangkan kemampuan di bidang teknologi informasi, baik
+        secara teori maupun praktik langsung di laboratorium jaringan.
+      </p>
+    </div>
+  </section>
+
+  <!-- Visi -->
+  <section class="section" id="visi">
+    <div class="section__card glass reveal">
+      <span class="section__eyebrow">02 · Arah Kami</span>
+      <h2 class="section__title">Visi</h2>
+      <p class="section__text">
+        Menjadi kelas yang unggul dalam bidang Teknik Komputer dan Jaringan, mampu bersaing
+        secara global, serta menghasilkan generasi yang kompeten, mandiri, dan berakhlak mulia.
+      </p>
+    </div>
+  </section>
+
+  <!-- Misi -->
+  <section class="section" id="misi">
+    <div class="section__card glass reveal">
+      <span class="section__eyebrow">03 · Langkah Kami</span>
+      <h2 class="section__title">Misi</h2>
+      <ul class="section__list">
+        <li>Meningkatkan kompetensi siswa dalam instalasi dan pemeliharaan jaringan komputer.</li>
+        <li>Membangun kerja sama tim yang solid melalui kegiatan praktik dan proyek kelas.</li>
+        <li>Menumbuhkan sikap disiplin, tanggung jawab, dan etos kerja profesional.</li>
+        <li>Mendorong inovasi dan rasa ingin tahu terhadap perkembangan teknologi terbaru.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Tujuan -->
+  <section class="section" id="tujuan">
+    <div class="section__card glass reveal">
+      <span class="section__eyebrow">04 · Capaian Kami</span>
+      <h2 class="section__title">Tujuan</h2>
+      <ul class="section__list">
+        <li>Mencetak lulusan yang siap kerja dan siap bersaing di dunia industri jaringan.</li>
+        <li>Menjadi kelas percontohan dalam kekompakan dan prestasi akademik maupun non-akademik.</li>
+        <li>Membekali siswa dengan sertifikasi kompetensi di bidang TKJ.</li>
+        <li>Menjalin hubungan yang harmonis antar siswa, guru, dan lingkungan sekolah.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY SECTION ============ -->
+  <section class="gallery" id="galeri">
+    <div class="gallery__heading reveal">
+      <span class="section__eyebrow">05 · Kenangan Kami</span>
+      <h2 class="section__title">Foto Bersama</h2>
+      <p class="section__text">Momen kebersamaan Kelas XI TKJ 2 yang selalu dikenang.</p>
+    </div>
+
+    <div class="gallery__list">
+      <figure class="gallery__item reveal">
+        <div class="gallery__frame">
+          <img src="foto1.jpg" alt="Foto bersama Kelas XI TKJ 2 - momen pertama" loading="lazy">
+        </div>
+        <figcaption>Kebersamaan di Ruang Kelas</figcaption>
+      </figure>
+
+      <figure class="gallery__item reveal">
+        <div class="gallery__frame">
+          <img src="foto2.jpg" alt="Foto bersama Kelas XI TKJ 2 - momen kedua" loading="lazy">
+        </div>
+        <figcaption>Praktik di Laboratorium Jaringan</figcaption>
+      </figure>
+
+      <figure class="gallery__item reveal">
+        <div class="gallery__frame">
+          <img src="foto3.jpg" alt="Foto bersama Kelas XI TKJ 2 - momen ketiga" loading="lazy">
+        </div>
+        <figcaption>Kegiatan Kelas Lainnya</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <p>&copy; <span id="year"></span> XI TKJ 2 — SMK Negeri 3 Lubuklinggau. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
